@@ -1,0 +1,2 @@
+[Pakistan's Best Legal Cases Practice Management Software](https://pk.pixiecrm.com/authentication/register?ps_plan=individual-lawyer-panel-monthly-package)<br>
+[Approved by 55+ Bar Associations Worldwide](https://pk.pixiecrm.com/authentication/register?ps_plan=individual-lawyer-panel-monthly-package)
