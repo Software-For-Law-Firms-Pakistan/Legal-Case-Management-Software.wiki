@@ -32,3 +32,11 @@ Features of Legal Case Management Software<br>
 
 [Sign up For FREE as a Law Firm Pakistan](https://app.solicitors.pk/authentication/register?ps_plan=corporate-plan-for-law-firms)
 
+[Free CRM For Legal Industry of Pakistan](https://solicitors.pk/crm-client-relationship-management-for-legal-industry/)
+
+[Free CRM For Lawyers of Pakistan](https://solicitors.pk/benefits-of-crm-client-relationship-management-software-for-lawyers/)
+
+[Free CRM For Advocates of Pakistan](https://solicitors.pk/benefits-of-crm-client-relationship-management-software-for-advocates/)
+
+[Free CRM For Law Firms of Pakistan](https://solicitors.pk/benefits-of-crm-client-relationship-management-law-firms/)
+
